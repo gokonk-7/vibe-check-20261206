@@ -1,0 +1,1 @@
+My codebase is a motel of single-use repos, each named after the bounty that birthed it, checked in for one commit and never visited again.
